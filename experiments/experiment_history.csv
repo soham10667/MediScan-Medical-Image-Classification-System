@@ -1,0 +1,3 @@
+experiment_id,run_id,timestamp,model_architecture,dataset_version,learning_rate,batch_size,epochs,optimizer,dropout_rate,image_size,test_accuracy,precision,recall,f1_score,roc_auc,training_time_sec
+EXP-001,RUN-RESNET50-01,2026-08-29 22:28:02,resnet50,ChestXRay_v1,0.0001,32,15,Adam,0.4,224x224,0.45,0.2368,0.45,0.3103,0.03,2.5
+EXP-002,RUN-EFFICIENTNET_B0-02,2026-08-29 22:28:03,efficientnet_b0,ChestXRay_v1,0.0001,32,15,Adam,0.4,224x224,0.0,0.0,0.0,0.0,0.0,1.22

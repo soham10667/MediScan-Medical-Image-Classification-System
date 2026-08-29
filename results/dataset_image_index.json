@@ -1,0 +1,842 @@
+{
+    "30e05ad0df7a2983c0b22793ab70d1ca96bc70906c66b7474a198e469ae85e00": {
+        "filename": "normal_001.png",
+        "relative_path": "train/Normal/normal_001.png",
+        "class": "NORMAL",
+        "split": "train",
+        "sha256": "30e05ad0df7a2983c0b22793ab70d1ca96bc70906c66b7474a198e469ae85e00"
+    },
+    "804bdaef375d5ed21986f635e864b6db5abd97f1006817009dacac35aaa5b889": {
+        "filename": "normal_002.png",
+        "relative_path": "train/Normal/normal_002.png",
+        "class": "NORMAL",
+        "split": "train",
+        "sha256": "804bdaef375d5ed21986f635e864b6db5abd97f1006817009dacac35aaa5b889"
+    },
+    "01a294072446f9044980d31d3ba520cf94b96589231e72cb104e9e9e9ef25f74": {
+        "filename": "normal_003.png",
+        "relative_path": "train/Normal/normal_003.png",
+        "class": "NORMAL",
+        "split": "train",
+        "sha256": "01a294072446f9044980d31d3ba520cf94b96589231e72cb104e9e9e9ef25f74"
+    },
+    "6b2bf09bb78498db073322a2fcd95a03e33de59593bfbb3add81c7dc1c2eda5c": {
+        "filename": "normal_004.png",
+        "relative_path": "train/Normal/normal_004.png",
+        "class": "NORMAL",
+        "split": "train",
+        "sha256": "6b2bf09bb78498db073322a2fcd95a03e33de59593bfbb3add81c7dc1c2eda5c"
+    },
+    "9832d8ed69fbeddd5904befecf503abde5acb9529acd88430d1b3bc84b4f8ab8": {
+        "filename": "normal_005.png",
+        "relative_path": "train/Normal/normal_005.png",
+        "class": "NORMAL",
+        "split": "train",
+        "sha256": "9832d8ed69fbeddd5904befecf503abde5acb9529acd88430d1b3bc84b4f8ab8"
+    },
+    "d556188caccddd5d32c5a2af3679602ed7263456906603cf2f2666a5f9486d71": {
+        "filename": "normal_006.png",
+        "relative_path": "train/Normal/normal_006.png",
+        "class": "NORMAL",
+        "split": "train",
+        "sha256": "d556188caccddd5d32c5a2af3679602ed7263456906603cf2f2666a5f9486d71"
+    },
+    "92bd90e35d3a5201de1b3b2ccab66f06f6932a376496134399a96d70d744a6b4": {
+        "filename": "normal_007.png",
+        "relative_path": "train/Normal/normal_007.png",
+        "class": "NORMAL",
+        "split": "train",
+        "sha256": "92bd90e35d3a5201de1b3b2ccab66f06f6932a376496134399a96d70d744a6b4"
+    },
+    "ae01ba868bb1900bf53dc75ee149c0075fe4a03d030461254d755861d9a82b65": {
+        "filename": "normal_008.png",
+        "relative_path": "train/Normal/normal_008.png",
+        "class": "NORMAL",
+        "split": "train",
+        "sha256": "ae01ba868bb1900bf53dc75ee149c0075fe4a03d030461254d755861d9a82b65"
+    },
+    "a77c51a96e01588beb2af886805d44c4a4bbe348ad918221df05134f0d0df69a": {
+        "filename": "normal_009.png",
+        "relative_path": "train/Normal/normal_009.png",
+        "class": "NORMAL",
+        "split": "train",
+        "sha256": "a77c51a96e01588beb2af886805d44c4a4bbe348ad918221df05134f0d0df69a"
+    },
+    "8219ae6587399509775742c10881c2e6f5cbf3f90fa300798d3abdfd2c56c93b": {
+        "filename": "normal_010.png",
+        "relative_path": "train/Normal/normal_010.png",
+        "class": "NORMAL",
+        "split": "train",
+        "sha256": "8219ae6587399509775742c10881c2e6f5cbf3f90fa300798d3abdfd2c56c93b"
+    },
+    "52aa0995064e3d63cb8830c49d696d40d3876a59d81e0005e123d67c4810a57b": {
+        "filename": "normal_011.png",
+        "relative_path": "train/Normal/normal_011.png",
+        "class": "NORMAL",
+        "split": "train",
+        "sha256": "52aa0995064e3d63cb8830c49d696d40d3876a59d81e0005e123d67c4810a57b"
+    },
+    "c2189b9aa8ad358853def6abcaec40f8f2a5240a30cbf4f3a303fe9811bf3b16": {
+        "filename": "normal_012.png",
+        "relative_path": "train/Normal/normal_012.png",
+        "class": "NORMAL",
+        "split": "train",
+        "sha256": "c2189b9aa8ad358853def6abcaec40f8f2a5240a30cbf4f3a303fe9811bf3b16"
+    },
+    "8daebf82bc734778eabcd61e65d472d931da134b01fc8c60ee9deabe74f20ceb": {
+        "filename": "normal_013.png",
+        "relative_path": "train/Normal/normal_013.png",
+        "class": "NORMAL",
+        "split": "train",
+        "sha256": "8daebf82bc734778eabcd61e65d472d931da134b01fc8c60ee9deabe74f20ceb"
+    },
+    "6e8044e2987867b7eefb3b5e8570b651905609ce96b4d88de6110d42de2754dd": {
+        "filename": "normal_014.png",
+        "relative_path": "train/Normal/normal_014.png",
+        "class": "NORMAL",
+        "split": "train",
+        "sha256": "6e8044e2987867b7eefb3b5e8570b651905609ce96b4d88de6110d42de2754dd"
+    },
+    "c1e03951db87787b3200aa39ccb5b441e2d1a97d52ed675d649456f6d4bcb267": {
+        "filename": "normal_015.png",
+        "relative_path": "train/Normal/normal_015.png",
+        "class": "NORMAL",
+        "split": "train",
+        "sha256": "c1e03951db87787b3200aa39ccb5b441e2d1a97d52ed675d649456f6d4bcb267"
+    },
+    "f689b4316a760f68a7eb9933eebfbc3e35e3b13d6ab0b7da2be0cc71f2e1eced": {
+        "filename": "normal_016.png",
+        "relative_path": "train/Normal/normal_016.png",
+        "class": "NORMAL",
+        "split": "train",
+        "sha256": "f689b4316a760f68a7eb9933eebfbc3e35e3b13d6ab0b7da2be0cc71f2e1eced"
+    },
+    "d7d824b39adb0cf7175a9673adcd468cc4e711df141e9996b852ef544416326f": {
+        "filename": "normal_017.png",
+        "relative_path": "train/Normal/normal_017.png",
+        "class": "NORMAL",
+        "split": "train",
+        "sha256": "d7d824b39adb0cf7175a9673adcd468cc4e711df141e9996b852ef544416326f"
+    },
+    "f230d748bd5f174d563ef759c1ae635f56cf78d4fc19287d86ba34e64438247e": {
+        "filename": "normal_018.png",
+        "relative_path": "train/Normal/normal_018.png",
+        "class": "NORMAL",
+        "split": "train",
+        "sha256": "f230d748bd5f174d563ef759c1ae635f56cf78d4fc19287d86ba34e64438247e"
+    },
+    "891f8b7c0c1fb42670408a6cbd8872936afe25abd9c26b307e2b18458d669581": {
+        "filename": "normal_019.png",
+        "relative_path": "train/Normal/normal_019.png",
+        "class": "NORMAL",
+        "split": "train",
+        "sha256": "891f8b7c0c1fb42670408a6cbd8872936afe25abd9c26b307e2b18458d669581"
+    },
+    "858a44f9765cf7ef81f1db40953ce1711b01275bb8d9b49d6e00df547b06fabf": {
+        "filename": "normal_020.png",
+        "relative_path": "train/Normal/normal_020.png",
+        "class": "NORMAL",
+        "split": "train",
+        "sha256": "858a44f9765cf7ef81f1db40953ce1711b01275bb8d9b49d6e00df547b06fabf"
+    },
+    "7aebbb4db5becaa053d87a023c15336100831cd4a99bae56e39931c3f99c7f2d": {
+        "filename": "normal_021.png",
+        "relative_path": "train/Normal/normal_021.png",
+        "class": "NORMAL",
+        "split": "train",
+        "sha256": "7aebbb4db5becaa053d87a023c15336100831cd4a99bae56e39931c3f99c7f2d"
+    },
+    "c33273d8e4df6f36ea65fb7dff80dc5cb9b55b7f4674033115b67fbbdfb75333": {
+        "filename": "normal_022.png",
+        "relative_path": "train/Normal/normal_022.png",
+        "class": "NORMAL",
+        "split": "train",
+        "sha256": "c33273d8e4df6f36ea65fb7dff80dc5cb9b55b7f4674033115b67fbbdfb75333"
+    },
+    "6467feb3d4fb2ef724829c4e78844e7c8e3b549053abf96cc17e1f976ea56427": {
+        "filename": "normal_023.png",
+        "relative_path": "train/Normal/normal_023.png",
+        "class": "NORMAL",
+        "split": "train",
+        "sha256": "6467feb3d4fb2ef724829c4e78844e7c8e3b549053abf96cc17e1f976ea56427"
+    },
+    "06c1056850283ae10bc20625d4e9757c7d6fcdb5824f5ac4ca96d93188fd9cd0": {
+        "filename": "normal_024.png",
+        "relative_path": "train/Normal/normal_024.png",
+        "class": "NORMAL",
+        "split": "train",
+        "sha256": "06c1056850283ae10bc20625d4e9757c7d6fcdb5824f5ac4ca96d93188fd9cd0"
+    },
+    "97740715f8b45b2e62ff41ee5a126e9aa72265a481c60017115b898df40df40b": {
+        "filename": "normal_025.png",
+        "relative_path": "train/Normal/normal_025.png",
+        "class": "NORMAL",
+        "split": "train",
+        "sha256": "97740715f8b45b2e62ff41ee5a126e9aa72265a481c60017115b898df40df40b"
+    },
+    "134b0985d6e609d09df1919c736275e1b21f469bad9814691215ad59b5b710bb": {
+        "filename": "normal_026.png",
+        "relative_path": "train/Normal/normal_026.png",
+        "class": "NORMAL",
+        "split": "train",
+        "sha256": "134b0985d6e609d09df1919c736275e1b21f469bad9814691215ad59b5b710bb"
+    },
+    "a08b668a4f26068f04323db9334d44ed5f6268e639f5c66c74c645ed72cfee9b": {
+        "filename": "normal_027.png",
+        "relative_path": "train/Normal/normal_027.png",
+        "class": "NORMAL",
+        "split": "train",
+        "sha256": "a08b668a4f26068f04323db9334d44ed5f6268e639f5c66c74c645ed72cfee9b"
+    },
+    "367dd6030f7d30f7bc155d5ce651b1733cfd7e9630ac721c328cb9c3e10d3db1": {
+        "filename": "normal_028.png",
+        "relative_path": "train/Normal/normal_028.png",
+        "class": "NORMAL",
+        "split": "train",
+        "sha256": "367dd6030f7d30f7bc155d5ce651b1733cfd7e9630ac721c328cb9c3e10d3db1"
+    },
+    "eedd4aac7f245a4e839e50ecbdc286aca82d97133df0bc465c0836033db812d0": {
+        "filename": "normal_029.png",
+        "relative_path": "train/Normal/normal_029.png",
+        "class": "NORMAL",
+        "split": "train",
+        "sha256": "eedd4aac7f245a4e839e50ecbdc286aca82d97133df0bc465c0836033db812d0"
+    },
+    "d09917f414fc2126083f5521e5de398b93b98d116599b8c0a91dc05bec68d7d7": {
+        "filename": "normal_030.png",
+        "relative_path": "train/Normal/normal_030.png",
+        "class": "NORMAL",
+        "split": "train",
+        "sha256": "d09917f414fc2126083f5521e5de398b93b98d116599b8c0a91dc05bec68d7d7"
+    },
+    "bef098eb69aeaa9aa60eecee17a26fb8587bae2f2b103d1a3d46746150c45646": {
+        "filename": "normal_031.png",
+        "relative_path": "train/Normal/normal_031.png",
+        "class": "NORMAL",
+        "split": "train",
+        "sha256": "bef098eb69aeaa9aa60eecee17a26fb8587bae2f2b103d1a3d46746150c45646"
+    },
+    "0e1a7d98abd8f1a3441f10a06f6b5bae70a7d3c9b8f364f93faf3a2cfde60362": {
+        "filename": "normal_032.png",
+        "relative_path": "train/Normal/normal_032.png",
+        "class": "NORMAL",
+        "split": "train",
+        "sha256": "0e1a7d98abd8f1a3441f10a06f6b5bae70a7d3c9b8f364f93faf3a2cfde60362"
+    },
+    "7615c06ecfef72f86d4ee8164491b7b6e418a37fd6eb3c9c29097b369a8a0c76": {
+        "filename": "normal_033.png",
+        "relative_path": "train/Normal/normal_033.png",
+        "class": "NORMAL",
+        "split": "train",
+        "sha256": "7615c06ecfef72f86d4ee8164491b7b6e418a37fd6eb3c9c29097b369a8a0c76"
+    },
+    "6a2d769a2b4aca87defa326e66fecc36b98adcbe8ec92dd23c4fc90a5ad81013": {
+        "filename": "normal_034.png",
+        "relative_path": "train/Normal/normal_034.png",
+        "class": "NORMAL",
+        "split": "train",
+        "sha256": "6a2d769a2b4aca87defa326e66fecc36b98adcbe8ec92dd23c4fc90a5ad81013"
+    },
+    "93af59150f8d53c5242a72886ecdf365415681eb09dcb37d4512f6bd3934c863": {
+        "filename": "normal_035.png",
+        "relative_path": "train/Normal/normal_035.png",
+        "class": "NORMAL",
+        "split": "train",
+        "sha256": "93af59150f8d53c5242a72886ecdf365415681eb09dcb37d4512f6bd3934c863"
+    },
+    "85cca2e03d491fcf555cde0a720a38416a26c9fc3094ea4b92ef883ebaa21225": {
+        "filename": "normal_036.png",
+        "relative_path": "train/Normal/normal_036.png",
+        "class": "NORMAL",
+        "split": "train",
+        "sha256": "85cca2e03d491fcf555cde0a720a38416a26c9fc3094ea4b92ef883ebaa21225"
+    },
+    "2429dd4127fb417075c6431fec040fa6b55cbc59917d5c47873ff5f632fead13": {
+        "filename": "normal_037.png",
+        "relative_path": "train/Normal/normal_037.png",
+        "class": "NORMAL",
+        "split": "train",
+        "sha256": "2429dd4127fb417075c6431fec040fa6b55cbc59917d5c47873ff5f632fead13"
+    },
+    "b9a4ebbf10781a3900b75cc09cfa4bbaa0852a64c10da6e2675382490765ee9c": {
+        "filename": "normal_038.png",
+        "relative_path": "train/Normal/normal_038.png",
+        "class": "NORMAL",
+        "split": "train",
+        "sha256": "b9a4ebbf10781a3900b75cc09cfa4bbaa0852a64c10da6e2675382490765ee9c"
+    },
+    "4f367590c406048f4d545dbc7b348a56cb1a9864659a50c14fba1e28c0732924": {
+        "filename": "normal_039.png",
+        "relative_path": "train/Normal/normal_039.png",
+        "class": "NORMAL",
+        "split": "train",
+        "sha256": "4f367590c406048f4d545dbc7b348a56cb1a9864659a50c14fba1e28c0732924"
+    },
+    "15b442f85f954b301659e82075a47fab86850fca462c0ebaa8a45c13da34c589": {
+        "filename": "normal_040.png",
+        "relative_path": "train/Normal/normal_040.png",
+        "class": "NORMAL",
+        "split": "train",
+        "sha256": "15b442f85f954b301659e82075a47fab86850fca462c0ebaa8a45c13da34c589"
+    },
+    "f215841fcb4df54c44e12dd8fb3a57ebb69f3d123642e16a08b452c58fe73cd8": {
+        "filename": "pneumonia_001.png",
+        "relative_path": "train/Pneumonia/pneumonia_001.png",
+        "class": "PNEUMONIA",
+        "split": "train",
+        "sha256": "f215841fcb4df54c44e12dd8fb3a57ebb69f3d123642e16a08b452c58fe73cd8"
+    },
+    "fe2a34a781d624b4f6869bb850ab5ea7829ad2c2161e1b763e6827b7399af069": {
+        "filename": "pneumonia_002.png",
+        "relative_path": "train/Pneumonia/pneumonia_002.png",
+        "class": "PNEUMONIA",
+        "split": "train",
+        "sha256": "fe2a34a781d624b4f6869bb850ab5ea7829ad2c2161e1b763e6827b7399af069"
+    },
+    "c545c7b009eb756e5a076aa9f0bbb96b80034d4bf3cc2733a2e39e61e38efa26": {
+        "filename": "pneumonia_003.png",
+        "relative_path": "train/Pneumonia/pneumonia_003.png",
+        "class": "PNEUMONIA",
+        "split": "train",
+        "sha256": "c545c7b009eb756e5a076aa9f0bbb96b80034d4bf3cc2733a2e39e61e38efa26"
+    },
+    "6752a9c78c705d3780973fe016e3241aac8c065df7e9516b78af1858f60ceda2": {
+        "filename": "pneumonia_004.png",
+        "relative_path": "train/Pneumonia/pneumonia_004.png",
+        "class": "PNEUMONIA",
+        "split": "train",
+        "sha256": "6752a9c78c705d3780973fe016e3241aac8c065df7e9516b78af1858f60ceda2"
+    },
+    "a43cd415b7ecfd9fe232f6358a00dc654800f3132efc195258fc53f9cb401d1b": {
+        "filename": "pneumonia_005.png",
+        "relative_path": "train/Pneumonia/pneumonia_005.png",
+        "class": "PNEUMONIA",
+        "split": "train",
+        "sha256": "a43cd415b7ecfd9fe232f6358a00dc654800f3132efc195258fc53f9cb401d1b"
+    },
+    "09acd6690db56445b734b49d57dd07dbbeb675ef8c736bfc497e4075a9e79fb7": {
+        "filename": "pneumonia_006.png",
+        "relative_path": "train/Pneumonia/pneumonia_006.png",
+        "class": "PNEUMONIA",
+        "split": "train",
+        "sha256": "09acd6690db56445b734b49d57dd07dbbeb675ef8c736bfc497e4075a9e79fb7"
+    },
+    "63055a366f26b04c6f24fd0283c5b77f40e6e7a5e5d5cb01bbec78db46f01630": {
+        "filename": "pneumonia_007.png",
+        "relative_path": "train/Pneumonia/pneumonia_007.png",
+        "class": "PNEUMONIA",
+        "split": "train",
+        "sha256": "63055a366f26b04c6f24fd0283c5b77f40e6e7a5e5d5cb01bbec78db46f01630"
+    },
+    "3b96998e20384d7f8926c8351da01f5a130682b37a0f58e67d16625cb37e89e9": {
+        "filename": "pneumonia_008.png",
+        "relative_path": "train/Pneumonia/pneumonia_008.png",
+        "class": "PNEUMONIA",
+        "split": "train",
+        "sha256": "3b96998e20384d7f8926c8351da01f5a130682b37a0f58e67d16625cb37e89e9"
+    },
+    "2b6c1f71415d8024d501c957089e8050b122e617fa3e39c959c248aeba2cd451": {
+        "filename": "pneumonia_009.png",
+        "relative_path": "train/Pneumonia/pneumonia_009.png",
+        "class": "PNEUMONIA",
+        "split": "train",
+        "sha256": "2b6c1f71415d8024d501c957089e8050b122e617fa3e39c959c248aeba2cd451"
+    },
+    "330d8ae0c632cc81d114645e15929d288d2b34cda89d146fe27d947dbd9d62cc": {
+        "filename": "pneumonia_010.png",
+        "relative_path": "train/Pneumonia/pneumonia_010.png",
+        "class": "PNEUMONIA",
+        "split": "train",
+        "sha256": "330d8ae0c632cc81d114645e15929d288d2b34cda89d146fe27d947dbd9d62cc"
+    },
+    "2baf75dbe2df34e88652abebebffed0bbcd2647687b2c68b408c38dc94105811": {
+        "filename": "pneumonia_011.png",
+        "relative_path": "train/Pneumonia/pneumonia_011.png",
+        "class": "PNEUMONIA",
+        "split": "train",
+        "sha256": "2baf75dbe2df34e88652abebebffed0bbcd2647687b2c68b408c38dc94105811"
+    },
+    "a0af1a12fcf6017a750333720ebf05c9e925e5f3d0d005cf5635a3980b71b0c1": {
+        "filename": "pneumonia_012.png",
+        "relative_path": "train/Pneumonia/pneumonia_012.png",
+        "class": "PNEUMONIA",
+        "split": "train",
+        "sha256": "a0af1a12fcf6017a750333720ebf05c9e925e5f3d0d005cf5635a3980b71b0c1"
+    },
+    "2c4625da8b1bb73f4bffddcd363d08fccb968dcb548d5a7e3ac9afb466f43b77": {
+        "filename": "pneumonia_013.png",
+        "relative_path": "train/Pneumonia/pneumonia_013.png",
+        "class": "PNEUMONIA",
+        "split": "train",
+        "sha256": "2c4625da8b1bb73f4bffddcd363d08fccb968dcb548d5a7e3ac9afb466f43b77"
+    },
+    "a81e79136a2547fa415f53b5fd19c737050c37c6ad918cde998a8d14d110f07d": {
+        "filename": "pneumonia_014.png",
+        "relative_path": "train/Pneumonia/pneumonia_014.png",
+        "class": "PNEUMONIA",
+        "split": "train",
+        "sha256": "a81e79136a2547fa415f53b5fd19c737050c37c6ad918cde998a8d14d110f07d"
+    },
+    "d42f9e9a1819b8556155e1d40b2a62ca2261e8068901c71ce64d0f19a0da7e7e": {
+        "filename": "pneumonia_015.png",
+        "relative_path": "train/Pneumonia/pneumonia_015.png",
+        "class": "PNEUMONIA",
+        "split": "train",
+        "sha256": "d42f9e9a1819b8556155e1d40b2a62ca2261e8068901c71ce64d0f19a0da7e7e"
+    },
+    "0da94906d327cc5028984e026c9a7929c6d83c879ed9e1036aa3a3b8930038de": {
+        "filename": "pneumonia_016.png",
+        "relative_path": "train/Pneumonia/pneumonia_016.png",
+        "class": "PNEUMONIA",
+        "split": "train",
+        "sha256": "0da94906d327cc5028984e026c9a7929c6d83c879ed9e1036aa3a3b8930038de"
+    },
+    "2fbabcaf76c4d713b1a4d0e1f0f48dacea36a1aeb791f8c55494e55990ae2d26": {
+        "filename": "pneumonia_017.png",
+        "relative_path": "train/Pneumonia/pneumonia_017.png",
+        "class": "PNEUMONIA",
+        "split": "train",
+        "sha256": "2fbabcaf76c4d713b1a4d0e1f0f48dacea36a1aeb791f8c55494e55990ae2d26"
+    },
+    "1e82ab28c2b61f404d57aea2454e2d6fab80cbf8c5898ad4a555f4f68730e0fc": {
+        "filename": "pneumonia_018.png",
+        "relative_path": "train/Pneumonia/pneumonia_018.png",
+        "class": "PNEUMONIA",
+        "split": "train",
+        "sha256": "1e82ab28c2b61f404d57aea2454e2d6fab80cbf8c5898ad4a555f4f68730e0fc"
+    },
+    "282774bd6eda50097b121bcc09f9a1956500700fe1b6d928bb5e2df8fa79b69e": {
+        "filename": "pneumonia_019.png",
+        "relative_path": "train/Pneumonia/pneumonia_019.png",
+        "class": "PNEUMONIA",
+        "split": "train",
+        "sha256": "282774bd6eda50097b121bcc09f9a1956500700fe1b6d928bb5e2df8fa79b69e"
+    },
+    "3ab6e7360a8d618e1e62a6fb321d9b4c12f831c45d78671af3dc9033567843b2": {
+        "filename": "pneumonia_020.png",
+        "relative_path": "train/Pneumonia/pneumonia_020.png",
+        "class": "PNEUMONIA",
+        "split": "train",
+        "sha256": "3ab6e7360a8d618e1e62a6fb321d9b4c12f831c45d78671af3dc9033567843b2"
+    },
+    "a5cbb89d0f776b6459173ae9c60f8ec5b2da83eea623d9835054b68bca0afada": {
+        "filename": "pneumonia_021.png",
+        "relative_path": "train/Pneumonia/pneumonia_021.png",
+        "class": "PNEUMONIA",
+        "split": "train",
+        "sha256": "a5cbb89d0f776b6459173ae9c60f8ec5b2da83eea623d9835054b68bca0afada"
+    },
+    "d1660983f866e8521fb96691be22f44f6a2318a865d3a30c9eb94894feec0456": {
+        "filename": "pneumonia_022.png",
+        "relative_path": "train/Pneumonia/pneumonia_022.png",
+        "class": "PNEUMONIA",
+        "split": "train",
+        "sha256": "d1660983f866e8521fb96691be22f44f6a2318a865d3a30c9eb94894feec0456"
+    },
+    "ee911ba66a819b37eeecb5f24ef35d7c9a30601fd355742ab2560d085ec5d249": {
+        "filename": "pneumonia_023.png",
+        "relative_path": "train/Pneumonia/pneumonia_023.png",
+        "class": "PNEUMONIA",
+        "split": "train",
+        "sha256": "ee911ba66a819b37eeecb5f24ef35d7c9a30601fd355742ab2560d085ec5d249"
+    },
+    "e394043006e469696268b0f5862c08bf25d50bbbbc5fb866eeee201db74c1f26": {
+        "filename": "pneumonia_024.png",
+        "relative_path": "train/Pneumonia/pneumonia_024.png",
+        "class": "PNEUMONIA",
+        "split": "train",
+        "sha256": "e394043006e469696268b0f5862c08bf25d50bbbbc5fb866eeee201db74c1f26"
+    },
+    "21fc8c4ac9c3cd1f7def4af2fbed813ddb09d4515037f884827507c7755fb3dd": {
+        "filename": "pneumonia_025.png",
+        "relative_path": "train/Pneumonia/pneumonia_025.png",
+        "class": "PNEUMONIA",
+        "split": "train",
+        "sha256": "21fc8c4ac9c3cd1f7def4af2fbed813ddb09d4515037f884827507c7755fb3dd"
+    },
+    "3eabe7e1dd73db8a2a5cf9d550e8ec61c50b6825e579dc308395e4f095657ae8": {
+        "filename": "pneumonia_026.png",
+        "relative_path": "train/Pneumonia/pneumonia_026.png",
+        "class": "PNEUMONIA",
+        "split": "train",
+        "sha256": "3eabe7e1dd73db8a2a5cf9d550e8ec61c50b6825e579dc308395e4f095657ae8"
+    },
+    "6e23f56ca08c02a9ae7567970d280c1f92bc5b61b4f7087451e0fdb98cea2bf0": {
+        "filename": "pneumonia_027.png",
+        "relative_path": "train/Pneumonia/pneumonia_027.png",
+        "class": "PNEUMONIA",
+        "split": "train",
+        "sha256": "6e23f56ca08c02a9ae7567970d280c1f92bc5b61b4f7087451e0fdb98cea2bf0"
+    },
+    "4a7b94c0a45259a30a452f618d346756a9c4546ef3daf0dc29002b349de1bfcb": {
+        "filename": "pneumonia_028.png",
+        "relative_path": "train/Pneumonia/pneumonia_028.png",
+        "class": "PNEUMONIA",
+        "split": "train",
+        "sha256": "4a7b94c0a45259a30a452f618d346756a9c4546ef3daf0dc29002b349de1bfcb"
+    },
+    "1d2f09d6f64439d9c86a4a5e5b522674daed8d78fde5a038eefee43ac6de9faa": {
+        "filename": "pneumonia_029.png",
+        "relative_path": "train/Pneumonia/pneumonia_029.png",
+        "class": "PNEUMONIA",
+        "split": "train",
+        "sha256": "1d2f09d6f64439d9c86a4a5e5b522674daed8d78fde5a038eefee43ac6de9faa"
+    },
+    "6a06a653ca1aed797188050d04acb468a44ec10aa2dbd9574b7816a79f61fcda": {
+        "filename": "pneumonia_030.png",
+        "relative_path": "train/Pneumonia/pneumonia_030.png",
+        "class": "PNEUMONIA",
+        "split": "train",
+        "sha256": "6a06a653ca1aed797188050d04acb468a44ec10aa2dbd9574b7816a79f61fcda"
+    },
+    "7a9334eebc6be1ed2436fc08521e1d6c70975b93cbeb23d6026f385d236fece8": {
+        "filename": "pneumonia_031.png",
+        "relative_path": "train/Pneumonia/pneumonia_031.png",
+        "class": "PNEUMONIA",
+        "split": "train",
+        "sha256": "7a9334eebc6be1ed2436fc08521e1d6c70975b93cbeb23d6026f385d236fece8"
+    },
+    "c3d323553b74de081448e34dff297932411d610da4ae6d8d7c7b1cd2d4033ad3": {
+        "filename": "pneumonia_032.png",
+        "relative_path": "train/Pneumonia/pneumonia_032.png",
+        "class": "PNEUMONIA",
+        "split": "train",
+        "sha256": "c3d323553b74de081448e34dff297932411d610da4ae6d8d7c7b1cd2d4033ad3"
+    },
+    "025c52210febfda76b9ac6f8afe65f43d14018c2c9f14db8f7492b5509a44a0f": {
+        "filename": "pneumonia_033.png",
+        "relative_path": "train/Pneumonia/pneumonia_033.png",
+        "class": "PNEUMONIA",
+        "split": "train",
+        "sha256": "025c52210febfda76b9ac6f8afe65f43d14018c2c9f14db8f7492b5509a44a0f"
+    },
+    "61aa5b011d11c83ac932fe9ebdb4158aa1692aaf8b25245448b23ff7b52ab25a": {
+        "filename": "pneumonia_034.png",
+        "relative_path": "train/Pneumonia/pneumonia_034.png",
+        "class": "PNEUMONIA",
+        "split": "train",
+        "sha256": "61aa5b011d11c83ac932fe9ebdb4158aa1692aaf8b25245448b23ff7b52ab25a"
+    },
+    "b5bbe0600518702dbb87a4bb24a500b95a1934f2672b598752c770ab2131192e": {
+        "filename": "pneumonia_035.png",
+        "relative_path": "train/Pneumonia/pneumonia_035.png",
+        "class": "PNEUMONIA",
+        "split": "train",
+        "sha256": "b5bbe0600518702dbb87a4bb24a500b95a1934f2672b598752c770ab2131192e"
+    },
+    "cd5afe2543ac00f1681ceff963c2b606fd48f61e49bb18d8550a095224acd331": {
+        "filename": "pneumonia_036.png",
+        "relative_path": "train/Pneumonia/pneumonia_036.png",
+        "class": "PNEUMONIA",
+        "split": "train",
+        "sha256": "cd5afe2543ac00f1681ceff963c2b606fd48f61e49bb18d8550a095224acd331"
+    },
+    "f1a670d01cf8a48f845c6efc3c1bd2dfd4f3d9c1654294b759e5712a29388241": {
+        "filename": "pneumonia_037.png",
+        "relative_path": "train/Pneumonia/pneumonia_037.png",
+        "class": "PNEUMONIA",
+        "split": "train",
+        "sha256": "f1a670d01cf8a48f845c6efc3c1bd2dfd4f3d9c1654294b759e5712a29388241"
+    },
+    "7b2698899d8f9e91fe3b31ae6e2f803b4c21014b47a8f552225650e9e5f922ec": {
+        "filename": "pneumonia_038.png",
+        "relative_path": "train/Pneumonia/pneumonia_038.png",
+        "class": "PNEUMONIA",
+        "split": "train",
+        "sha256": "7b2698899d8f9e91fe3b31ae6e2f803b4c21014b47a8f552225650e9e5f922ec"
+    },
+    "a32f639800fc795a9d8fa3ea0f60d262872c2c0c4ecd30a454525fd70f845141": {
+        "filename": "pneumonia_039.png",
+        "relative_path": "train/Pneumonia/pneumonia_039.png",
+        "class": "PNEUMONIA",
+        "split": "train",
+        "sha256": "a32f639800fc795a9d8fa3ea0f60d262872c2c0c4ecd30a454525fd70f845141"
+    },
+    "fc02d49eff1f53e4ec9f78af2be0fb2cffd8d7519a377fdb77612842cdd7fc15": {
+        "filename": "pneumonia_040.png",
+        "relative_path": "train/Pneumonia/pneumonia_040.png",
+        "class": "PNEUMONIA",
+        "split": "train",
+        "sha256": "fc02d49eff1f53e4ec9f78af2be0fb2cffd8d7519a377fdb77612842cdd7fc15"
+    },
+    "1e2b1794899a7747a9ce86234ad60b2ff395ac38c57992c824eccd7ea1674e30": {
+        "filename": "normal_001.png",
+        "relative_path": "val/Normal/normal_001.png",
+        "class": "NORMAL",
+        "split": "val",
+        "sha256": "1e2b1794899a7747a9ce86234ad60b2ff395ac38c57992c824eccd7ea1674e30"
+    },
+    "118d5d9a5951ab20122ebe92582a6aa19331184194fc62d2c7acc2351e51b0c2": {
+        "filename": "normal_002.png",
+        "relative_path": "val/Normal/normal_002.png",
+        "class": "NORMAL",
+        "split": "val",
+        "sha256": "118d5d9a5951ab20122ebe92582a6aa19331184194fc62d2c7acc2351e51b0c2"
+    },
+    "d92d486e855141c5fc5ed25ab8e6d55223aa999f1cd8be0e4f55211c49c16d7b": {
+        "filename": "normal_003.png",
+        "relative_path": "val/Normal/normal_003.png",
+        "class": "NORMAL",
+        "split": "val",
+        "sha256": "d92d486e855141c5fc5ed25ab8e6d55223aa999f1cd8be0e4f55211c49c16d7b"
+    },
+    "cea8b3e960191de6fa9a63637c3acbeb6dde2922d0a07722c6daa685cf906d1f": {
+        "filename": "normal_004.png",
+        "relative_path": "val/Normal/normal_004.png",
+        "class": "NORMAL",
+        "split": "val",
+        "sha256": "cea8b3e960191de6fa9a63637c3acbeb6dde2922d0a07722c6daa685cf906d1f"
+    },
+    "77e450e05a676222d8581183a43d6ecd867ea97cc09442d11c88459ba2102290": {
+        "filename": "normal_005.png",
+        "relative_path": "val/Normal/normal_005.png",
+        "class": "NORMAL",
+        "split": "val",
+        "sha256": "77e450e05a676222d8581183a43d6ecd867ea97cc09442d11c88459ba2102290"
+    },
+    "2940df9ffb56a3d7f3e1e9737aa5c01e9f03bf54141c27b253db71cd83778b81": {
+        "filename": "normal_006.png",
+        "relative_path": "val/Normal/normal_006.png",
+        "class": "NORMAL",
+        "split": "val",
+        "sha256": "2940df9ffb56a3d7f3e1e9737aa5c01e9f03bf54141c27b253db71cd83778b81"
+    },
+    "947351cb6990c6fdf5a9ed4c4f5e49e6ee7d036d9dc7359ee426fec9711f0496": {
+        "filename": "normal_007.png",
+        "relative_path": "val/Normal/normal_007.png",
+        "class": "NORMAL",
+        "split": "val",
+        "sha256": "947351cb6990c6fdf5a9ed4c4f5e49e6ee7d036d9dc7359ee426fec9711f0496"
+    },
+    "677afb88bba46f431b8b833a1051e15e3c5db315618aadf7c7ef9cbf25ad7358": {
+        "filename": "normal_008.png",
+        "relative_path": "val/Normal/normal_008.png",
+        "class": "NORMAL",
+        "split": "val",
+        "sha256": "677afb88bba46f431b8b833a1051e15e3c5db315618aadf7c7ef9cbf25ad7358"
+    },
+    "bc5b6de77f43a280b55fd3a01a4aaaa47988b6b1c1d0d88e5fb4a241800d2975": {
+        "filename": "normal_009.png",
+        "relative_path": "val/Normal/normal_009.png",
+        "class": "NORMAL",
+        "split": "val",
+        "sha256": "bc5b6de77f43a280b55fd3a01a4aaaa47988b6b1c1d0d88e5fb4a241800d2975"
+    },
+    "1dbbabbc06b67a99681f39c7756a3f8ce9a8636989495e78b455d9dde395ed22": {
+        "filename": "normal_010.png",
+        "relative_path": "val/Normal/normal_010.png",
+        "class": "NORMAL",
+        "split": "val",
+        "sha256": "1dbbabbc06b67a99681f39c7756a3f8ce9a8636989495e78b455d9dde395ed22"
+    },
+    "023cbb16b0ee915e3ec2f95f23181b9733e8643e0005fa0e47354f117c16128e": {
+        "filename": "pneumonia_001.png",
+        "relative_path": "val/Pneumonia/pneumonia_001.png",
+        "class": "PNEUMONIA",
+        "split": "val",
+        "sha256": "023cbb16b0ee915e3ec2f95f23181b9733e8643e0005fa0e47354f117c16128e"
+    },
+    "d5a2c286c6363daad9dda19c8e09214eb1aecbba727cddd895b24fdf223f76cf": {
+        "filename": "pneumonia_002.png",
+        "relative_path": "val/Pneumonia/pneumonia_002.png",
+        "class": "PNEUMONIA",
+        "split": "val",
+        "sha256": "d5a2c286c6363daad9dda19c8e09214eb1aecbba727cddd895b24fdf223f76cf"
+    },
+    "1fb991f717ecd83043c9d1609e33d436f5bf214d089339001b956323f4a5e163": {
+        "filename": "pneumonia_003.png",
+        "relative_path": "val/Pneumonia/pneumonia_003.png",
+        "class": "PNEUMONIA",
+        "split": "val",
+        "sha256": "1fb991f717ecd83043c9d1609e33d436f5bf214d089339001b956323f4a5e163"
+    },
+    "3fd96f23de03c87da02886db3c8a2afe1484638459186cae0b2bed1351d491d5": {
+        "filename": "pneumonia_004.png",
+        "relative_path": "val/Pneumonia/pneumonia_004.png",
+        "class": "PNEUMONIA",
+        "split": "val",
+        "sha256": "3fd96f23de03c87da02886db3c8a2afe1484638459186cae0b2bed1351d491d5"
+    },
+    "391954687e63b42d6bb53e3c1ad68f2d6763feafadd060ddc818df0c5b7c1d70": {
+        "filename": "pneumonia_005.png",
+        "relative_path": "val/Pneumonia/pneumonia_005.png",
+        "class": "PNEUMONIA",
+        "split": "val",
+        "sha256": "391954687e63b42d6bb53e3c1ad68f2d6763feafadd060ddc818df0c5b7c1d70"
+    },
+    "9badb94cc2dc1c3ca8f2e708646242ea98e00c7de8d4d6ac97a6616e6e70f8f4": {
+        "filename": "pneumonia_006.png",
+        "relative_path": "val/Pneumonia/pneumonia_006.png",
+        "class": "PNEUMONIA",
+        "split": "val",
+        "sha256": "9badb94cc2dc1c3ca8f2e708646242ea98e00c7de8d4d6ac97a6616e6e70f8f4"
+    },
+    "bf77c67fb27c70b3eb1425a927333861f6cf4300e7ae132da18624e2d0d94031": {
+        "filename": "pneumonia_007.png",
+        "relative_path": "val/Pneumonia/pneumonia_007.png",
+        "class": "PNEUMONIA",
+        "split": "val",
+        "sha256": "bf77c67fb27c70b3eb1425a927333861f6cf4300e7ae132da18624e2d0d94031"
+    },
+    "9a411a75c15ef188fbee56766929151caab50682316d6363f65590dd8a6fef1d": {
+        "filename": "pneumonia_008.png",
+        "relative_path": "val/Pneumonia/pneumonia_008.png",
+        "class": "PNEUMONIA",
+        "split": "val",
+        "sha256": "9a411a75c15ef188fbee56766929151caab50682316d6363f65590dd8a6fef1d"
+    },
+    "8b93d57c7d0fafa7982e2d4d312b2225691da5a8e7186fdf63e78ead25a53935": {
+        "filename": "pneumonia_009.png",
+        "relative_path": "val/Pneumonia/pneumonia_009.png",
+        "class": "PNEUMONIA",
+        "split": "val",
+        "sha256": "8b93d57c7d0fafa7982e2d4d312b2225691da5a8e7186fdf63e78ead25a53935"
+    },
+    "6f4a5eed72d54cd5da06589be64fdb7057835db4a2c462bad8e807c81ef483b8": {
+        "filename": "pneumonia_010.png",
+        "relative_path": "val/Pneumonia/pneumonia_010.png",
+        "class": "PNEUMONIA",
+        "split": "val",
+        "sha256": "6f4a5eed72d54cd5da06589be64fdb7057835db4a2c462bad8e807c81ef483b8"
+    },
+    "28cb06d4e7d1b759d7704a773d80d4502ef539d02927857fcf5a944881eee04e": {
+        "filename": "normal_001.png",
+        "relative_path": "test/Normal/normal_001.png",
+        "class": "NORMAL",
+        "split": "test",
+        "sha256": "28cb06d4e7d1b759d7704a773d80d4502ef539d02927857fcf5a944881eee04e"
+    },
+    "ccd4f694634cc2071dcc0a4f01128e408e163119b3756b9b880181f94d1edab3": {
+        "filename": "normal_002.png",
+        "relative_path": "test/Normal/normal_002.png",
+        "class": "NORMAL",
+        "split": "test",
+        "sha256": "ccd4f694634cc2071dcc0a4f01128e408e163119b3756b9b880181f94d1edab3"
+    },
+    "d4da98b39464149ff15ca9689d1463701d3b73e9ed7fa43aa3eb891b9f660782": {
+        "filename": "normal_003.png",
+        "relative_path": "test/Normal/normal_003.png",
+        "class": "NORMAL",
+        "split": "test",
+        "sha256": "d4da98b39464149ff15ca9689d1463701d3b73e9ed7fa43aa3eb891b9f660782"
+    },
+    "45e423adb7e7122afb45ac6722949f7d88ed8de93383f85b60d061066c90a189": {
+        "filename": "normal_004.png",
+        "relative_path": "test/Normal/normal_004.png",
+        "class": "NORMAL",
+        "split": "test",
+        "sha256": "45e423adb7e7122afb45ac6722949f7d88ed8de93383f85b60d061066c90a189"
+    },
+    "a655427775f0b7af2ac1d41489b4a755082e2ee82b6ee7dd0979ea1651463a9b": {
+        "filename": "normal_005.png",
+        "relative_path": "test/Normal/normal_005.png",
+        "class": "NORMAL",
+        "split": "test",
+        "sha256": "a655427775f0b7af2ac1d41489b4a755082e2ee82b6ee7dd0979ea1651463a9b"
+    },
+    "4171d8d6d5af05037a59d3df12f8fb694f6e2cc615814b81d82f2f9c7f5f9323": {
+        "filename": "normal_006.png",
+        "relative_path": "test/Normal/normal_006.png",
+        "class": "NORMAL",
+        "split": "test",
+        "sha256": "4171d8d6d5af05037a59d3df12f8fb694f6e2cc615814b81d82f2f9c7f5f9323"
+    },
+    "b372297441dddd1912d73a7790e06000a74885d5f1506f5cc8b5a3d91848d7e7": {
+        "filename": "normal_007.png",
+        "relative_path": "test/Normal/normal_007.png",
+        "class": "NORMAL",
+        "split": "test",
+        "sha256": "b372297441dddd1912d73a7790e06000a74885d5f1506f5cc8b5a3d91848d7e7"
+    },
+    "cd83943660d12625a57e827e18a2752de3a35e8e2682198579e7551ae589fe17": {
+        "filename": "normal_008.png",
+        "relative_path": "test/Normal/normal_008.png",
+        "class": "NORMAL",
+        "split": "test",
+        "sha256": "cd83943660d12625a57e827e18a2752de3a35e8e2682198579e7551ae589fe17"
+    },
+    "210b4ae21207a41fd24332a035847776a597a7cad80592a3a2389c723723ff7d": {
+        "filename": "normal_009.png",
+        "relative_path": "test/Normal/normal_009.png",
+        "class": "NORMAL",
+        "split": "test",
+        "sha256": "210b4ae21207a41fd24332a035847776a597a7cad80592a3a2389c723723ff7d"
+    },
+    "690e63599ef25da55cfa0e21a150fd08f088adf51adfb00b68f6e7d1cb511f54": {
+        "filename": "normal_010.png",
+        "relative_path": "test/Normal/normal_010.png",
+        "class": "NORMAL",
+        "split": "test",
+        "sha256": "690e63599ef25da55cfa0e21a150fd08f088adf51adfb00b68f6e7d1cb511f54"
+    },
+    "a075f96c5bb1d69053d00ec0dd3064009f45ad72fb491b638c7fff3db6e6cae6": {
+        "filename": "pneumonia_001.png",
+        "relative_path": "test/Pneumonia/pneumonia_001.png",
+        "class": "PNEUMONIA",
+        "split": "test",
+        "sha256": "a075f96c5bb1d69053d00ec0dd3064009f45ad72fb491b638c7fff3db6e6cae6"
+    },
+    "f7d0e6919ddb14f71b80e5ad316b04a093ab6adb8bc14755f8585a43dab22869": {
+        "filename": "pneumonia_002.png",
+        "relative_path": "test/Pneumonia/pneumonia_002.png",
+        "class": "PNEUMONIA",
+        "split": "test",
+        "sha256": "f7d0e6919ddb14f71b80e5ad316b04a093ab6adb8bc14755f8585a43dab22869"
+    },
+    "f4023724aa43a61b2c886519854f2a48caa12002baa32ae6cd9699cc846bf1a1": {
+        "filename": "pneumonia_003.png",
+        "relative_path": "test/Pneumonia/pneumonia_003.png",
+        "class": "PNEUMONIA",
+        "split": "test",
+        "sha256": "f4023724aa43a61b2c886519854f2a48caa12002baa32ae6cd9699cc846bf1a1"
+    },
+    "f01aa30cda0fc883114976b45050334e6d81c8740773e4d4c36c04c2819877fe": {
+        "filename": "pneumonia_004.png",
+        "relative_path": "test/Pneumonia/pneumonia_004.png",
+        "class": "PNEUMONIA",
+        "split": "test",
+        "sha256": "f01aa30cda0fc883114976b45050334e6d81c8740773e4d4c36c04c2819877fe"
+    },
+    "5e0ec96ccde460be5cb126f2d1315b8f91b2f3df03b228dfedabba8d5e9179ce": {
+        "filename": "pneumonia_005.png",
+        "relative_path": "test/Pneumonia/pneumonia_005.png",
+        "class": "PNEUMONIA",
+        "split": "test",
+        "sha256": "5e0ec96ccde460be5cb126f2d1315b8f91b2f3df03b228dfedabba8d5e9179ce"
+    },
+    "7326230ebc8cab5e3e62fca9081d240a532fd9681056491d57bfbcde1331d997": {
+        "filename": "pneumonia_006.png",
+        "relative_path": "test/Pneumonia/pneumonia_006.png",
+        "class": "PNEUMONIA",
+        "split": "test",
+        "sha256": "7326230ebc8cab5e3e62fca9081d240a532fd9681056491d57bfbcde1331d997"
+    },
+    "d73d9a5d9c49ba673d5387b053b4d70917044b0b665d8ad25ef86bd27b8ceb1b": {
+        "filename": "pneumonia_007.png",
+        "relative_path": "test/Pneumonia/pneumonia_007.png",
+        "class": "PNEUMONIA",
+        "split": "test",
+        "sha256": "d73d9a5d9c49ba673d5387b053b4d70917044b0b665d8ad25ef86bd27b8ceb1b"
+    },
+    "910f4fe89fd69a58243fc4ab3fd0e6091a13056a43d4c952a1542f8f4c36d05e": {
+        "filename": "pneumonia_008.png",
+        "relative_path": "test/Pneumonia/pneumonia_008.png",
+        "class": "PNEUMONIA",
+        "split": "test",
+        "sha256": "910f4fe89fd69a58243fc4ab3fd0e6091a13056a43d4c952a1542f8f4c36d05e"
+    },
+    "b1a5e5d4c439bfb519d49175ec790132fcc21020fd8edb23d83d4b8d158bea2a": {
+        "filename": "pneumonia_009.png",
+        "relative_path": "test/Pneumonia/pneumonia_009.png",
+        "class": "PNEUMONIA",
+        "split": "test",
+        "sha256": "b1a5e5d4c439bfb519d49175ec790132fcc21020fd8edb23d83d4b8d158bea2a"
+    },
+    "c585912293d32eb421c91aa6e6858d33059305f5fec486a3cce601bf87c55e40": {
+        "filename": "pneumonia_010.png",
+        "relative_path": "test/Pneumonia/pneumonia_010.png",
+        "class": "PNEUMONIA",
+        "split": "test",
+        "sha256": "c585912293d32eb421c91aa6e6858d33059305f5fec486a3cce601bf87c55e40"
+    }
+}

@@ -1,0 +1,112 @@
+[
+    {
+        "sample_id": 1,
+        "sample_name": "Sample #1 (NORMAL)",
+        "actual_class": "NORMAL",
+        "predicted_class": "PNEUMONIA",
+        "confidence": 52.75,
+        "status": "Incorrect Prediction",
+        "original": "sample_01_original.jpg",
+        "heatmap": "sample_01_heatmap.jpg",
+        "overlay": "sample_01_overlay.jpg"
+    },
+    {
+        "sample_id": 2,
+        "sample_name": "Sample #2 (NORMAL)",
+        "actual_class": "NORMAL",
+        "predicted_class": "PNEUMONIA",
+        "confidence": 51.53,
+        "status": "Incorrect Prediction",
+        "original": "sample_02_original.jpg",
+        "heatmap": "sample_02_heatmap.jpg",
+        "overlay": "sample_02_overlay.jpg"
+    },
+    {
+        "sample_id": 3,
+        "sample_name": "Sample #3 (NORMAL)",
+        "actual_class": "NORMAL",
+        "predicted_class": "PNEUMONIA",
+        "confidence": 52.79,
+        "status": "Incorrect Prediction",
+        "original": "sample_03_original.jpg",
+        "heatmap": "sample_03_heatmap.jpg",
+        "overlay": "sample_03_overlay.jpg"
+    },
+    {
+        "sample_id": 4,
+        "sample_name": "Sample #4 (NORMAL)",
+        "actual_class": "NORMAL",
+        "predicted_class": "PNEUMONIA",
+        "confidence": 52.25,
+        "status": "Incorrect Prediction",
+        "original": "sample_04_original.jpg",
+        "heatmap": "sample_04_heatmap.jpg",
+        "overlay": "sample_04_overlay.jpg"
+    },
+    {
+        "sample_id": 5,
+        "sample_name": "Sample #5 (NORMAL)",
+        "actual_class": "NORMAL",
+        "predicted_class": "PNEUMONIA",
+        "confidence": 50.76,
+        "status": "Incorrect Prediction",
+        "original": "sample_05_original.jpg",
+        "heatmap": "sample_05_heatmap.jpg",
+        "overlay": "sample_05_overlay.jpg"
+    },
+    {
+        "sample_id": 6,
+        "sample_name": "Sample #6 (PNEUMONIA)",
+        "actual_class": "PNEUMONIA",
+        "predicted_class": "PNEUMONIA",
+        "confidence": 50.3,
+        "status": "Correct Prediction",
+        "original": "sample_06_original.jpg",
+        "heatmap": "sample_06_heatmap.jpg",
+        "overlay": "sample_06_overlay.jpg"
+    },
+    {
+        "sample_id": 7,
+        "sample_name": "Sample #7 (PNEUMONIA)",
+        "actual_class": "PNEUMONIA",
+        "predicted_class": "PNEUMONIA",
+        "confidence": 50.8,
+        "status": "Correct Prediction",
+        "original": "sample_07_original.jpg",
+        "heatmap": "sample_07_heatmap.jpg",
+        "overlay": "sample_07_overlay.jpg"
+    },
+    {
+        "sample_id": 8,
+        "sample_name": "Sample #8 (PNEUMONIA)",
+        "actual_class": "PNEUMONIA",
+        "predicted_class": "PNEUMONIA",
+        "confidence": 50.75,
+        "status": "Correct Prediction",
+        "original": "sample_08_original.jpg",
+        "heatmap": "sample_08_heatmap.jpg",
+        "overlay": "sample_08_overlay.jpg"
+    },
+    {
+        "sample_id": 9,
+        "sample_name": "Sample #9 (PNEUMONIA)",
+        "actual_class": "PNEUMONIA",
+        "predicted_class": "PNEUMONIA",
+        "confidence": 50.03,
+        "status": "Correct Prediction",
+        "original": "sample_09_original.jpg",
+        "heatmap": "sample_09_heatmap.jpg",
+        "overlay": "sample_09_overlay.jpg"
+    },
+    {
+        "sample_id": 10,
+        "sample_name": "Sample #10 (PNEUMONIA)",
+        "actual_class": "PNEUMONIA",
+        "predicted_class": "PNEUMONIA",
+        "confidence": 50.9,
+        "status": "Correct Prediction",
+        "original": "sample_10_original.jpg",
+        "heatmap": "sample_10_heatmap.jpg",
+        "overlay": "sample_10_overlay.jpg"
+    }
+]

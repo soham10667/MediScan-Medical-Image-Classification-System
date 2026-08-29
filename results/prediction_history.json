@@ -1,0 +1,52 @@
+[
+    {
+        "filename": "person15_bacteria_52.jpeg",
+        "image_path": "E:\\mediscan\\outputs/uploads\\20260829_230051_person15_bacteria_52.jpeg",
+        "gradcam_path": "E:\\mediscan\\outputs/gradcam/user_uploads\\20260829_230051_overlay_person15_bacteria_52.jpeg.png",
+        "predicted_class": "NORMAL",
+        "confidence": 55.39,
+        "actual_class": "Unknown",
+        "dataset_split": "N/A",
+        "source": "External Upload",
+        "correct": null,
+        "model": "EfficientNet-B0",
+        "timestamp": "2026-08-29 23:00:51"
+    },
+    {
+        "filename": "person10_bacteria_43.jpeg",
+        "image_path": "E:\\mediscan\\outputs/uploads\\20260829_225723_person10_bacteria_43.jpeg",
+        "gradcam_path": "E:\\mediscan\\outputs/gradcam/user_uploads\\20260829_225723_overlay_person10_bacteria_43.jpeg.png",
+        "predicted_class": "NORMAL",
+        "confidence": 63.89,
+        "actual_class": "Unknown",
+        "dataset_split": "N/A",
+        "source": "External Upload",
+        "correct": null,
+        "model": "EfficientNet-B0",
+        "timestamp": "2026-08-29 22:57:23"
+    },
+    {
+        "filename": "person10_bacteria_43.jpeg",
+        "image_path": "E:\\mediscan\\outputs/uploads\\20260829_223911_person10_bacteria_43.jpeg",
+        "gradcam_path": "E:\\mediscan\\outputs/gradcam/user_uploads\\20260829_223911_overlay_person10_bacteria_43.jpeg.png",
+        "predicted_class": "PNEUMONIA",
+        "confidence": 51.22,
+        "actual_class": "PNEUMONIA",
+        "correct": true,
+        "model": "ResNet50",
+        "source": "user_upload",
+        "timestamp": "2026-08-29 22:39:11"
+    },
+    {
+        "filename": "person1_bacteria_1.jpeg",
+        "image_path": "E:\\mediscan\\outputs/uploads\\20260829_223646_person1_bacteria_1.jpeg",
+        "gradcam_path": "E:\\mediscan\\outputs/gradcam/user_uploads\\20260829_223646_overlay_person1_bacteria_1.jpeg.png",
+        "predicted_class": "PNEUMONIA",
+        "confidence": 53.15,
+        "actual_class": "NORMAL",
+        "correct": false,
+        "model": "ResNet50",
+        "source": "user_upload",
+        "timestamp": "2026-08-29 22:36:46"
+    }
+]

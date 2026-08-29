@@ -1,0 +1,32 @@
+{
+    "dataset_name": "Kaggle Chest X-Ray (Pneumonia)",
+    "dataset_root": "E:\\mediscan\\data",
+    "splits": {
+        "train": {
+            "counts": {
+                "Normal": 40,
+                "Pneumonia": 40
+            },
+            "total": 80
+        },
+        "val": {
+            "counts": {
+                "Normal": 10,
+                "Pneumonia": 10
+            },
+            "total": 20
+        },
+        "test": {
+            "counts": {
+                "Normal": 10,
+                "Pneumonia": 10
+            },
+            "total": 20
+        }
+    },
+    "total_images": 120,
+    "classes": [
+        "Normal",
+        "Pneumonia"
+    ]
+}
